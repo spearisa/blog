@@ -41,7 +41,7 @@ No, no está al revés. La regex que busca la palabra exacta «menú» no la enc
 
 ## Cómo nos lo cruzamos
 
-En [fone.me](https://www.fone.me/es/ia-que-llama-por-ti) hacemos un agente que llama por teléfono en nombre de una persona. Después de cada llamada, un clasificador lee la transcripción y decide si atendió alguien, un contestador o un menú de esos de «marque 1». Buena parte es una lista de frases dentro de una regex, con esta forma:
+En fone.me hacemos un agente que llama por teléfono en nombre de una persona. Después de cada llamada, un clasificador lee la transcripción y decide si atendió alguien, un contestador o un menú de esos de «marque 1». Buena parte es una lista de frases dentro de una regex, con esta forma:
 
 ```js
 /\b(?:main menu|press \d|marque \d|sistema autom[aá]tico)\b/i
